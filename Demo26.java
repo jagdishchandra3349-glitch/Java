@@ -57,8 +57,85 @@ public class Demo26 {
 
         // searching 
 
-        System.out.println(s1.contains("eet"));
+        // System.out.println(s1.contains("eet"));
+        // System.out.println(s1.indexOf('e'));
+
+        // System.out.println(s1.startsWith("je"));
+
+        // extraction:/ transformation:
+
+        // System.out.println(s1.substring(1 , 3));
+        // System.out.println(s1.toUpperCase());
+        // System.out.println(s1.toLowerCase());
+
+      //  System.out.println(s1.trim()); //remove spaces left and right 
+      //  System.out.println(s1.strip()); // unicode friendly
+
+      //  System.out.println(s1.repeat(3));
+      //  System.out.println(s1.replace( 'e' , 'i'));
+  
+         
+      // Split and join - imp
+      
+      //  String s3 = "Aditya - jeetu - pathak";
+      //  String [] arr = s3.split("-");
+      //  for(String s : arr)
+      //  {
+      //   System.out.println(s);
+      //  }
+    //  join:
+    //  System.out.println(String.join("-"  , "a","b","c"));
+      
+
+        // conversion: another data type ->string:
+
+        // String s4 = new String(String.valueOf(10));
+
+        //  byte[] value =  s1.getBytes();
+        //  for(byte i  :  value)
+        //  {
+        //   System.out.println(i + " ");
+        //  }
+      
+
+      //  advance -> intern() , format()
+
+      //  String s5 = new String("heelo");
+      //   String s6 = s5.intern();
+      //   System.out.println(s5==s6);
+
+  
+      // //  format
+      // String name = "jeetu";
+      // int age = 20;
+
+      // System.out.println("Hello" + " " + name + " ," + "your age is" + " " + age);
+      // System.out.println(String.format("hello %s , your age is %s" , name , age));
+  
+       
+      StringBuilder sb = new StringBuilder();
+      sb.append("jeetu");
+      sb.append("singh");
+      // 5+5 = 10
+      
+      // sb.insert(1 , "kke");
+      // sb.delete(1, 3);
+
+      // sb.replace(1, 3 , "km");
+      // sb.reverse();
+      // System.out.println(sb.charAt(4));
+      // System.out.println(sb.length());
+
+
+      //  sb.setCharAt(2 ,'k');
+      // sb.append("world");
+      // System.out.println(sb.capacity()); // 16 
+        // sb.trimToSize(); //remove the unneccary space:
+        //  System.out.println(sb.capacity());
+
 
       
-      }
+
+        
     }
+  }
